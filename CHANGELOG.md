@@ -21,6 +21,53 @@ These are planned, not promised, and there are no dates. The order can change, a
 
 - **Rackcraft on Forge 1.20.1 (3.1).** The same mod for Forge packs, alongside the Fabric build.
 
+## Rackcraft 3.0.1 (2026-12-04)
+
+A bug-fix release: rival companies can no longer use your machines, fewer lost items, less lag. No world changes; just swap the jar. Needs Fabric Loader 0.16.0 or newer.
+
+**Your stuff stays yours**
+- Rival companies can no longer use, repair or inspect your Rail Cannon, rename your Patch Panel, or cut your fiber links with a Fiber Splicer.
+- ComputerCraft: a computer placed by another company can no longer launch your rockets or read your balance, history or machine contents. Computers placed before 3.0.1 keep working as before.
+- The Constructor Gauntlet, Terraformer and Cable Planner respect spawn protection.
+- Site Planner drones no longer dig up a chest or anything else built on a planned spot while they were on their way.
+
+**Nothing lost**
+- Logging out while seated in a Rail Cannon no longer drops you near the world origin.
+- The Storage Exporter no longer deletes items (and the RackCoin spent on them) when storage is full; anything storage can't take is dropped on the exporter.
+- Station Cores keep their loaded chunks across server restarts.
+- A lit tokamak is no longer quenched when part of its ring is out of loaded range.
+- The ending's shutdown no longer finishes early just after a restart while the base is still powered.
+- Fixed a rare chance of losing recent company membership changes.
+
+**Fixes you'll notice**
+- Teleport pads no longer send you straight back where you came from.
+- Shackle chains draw reliably with more than one company; Storage Links show your own company's counts; one company's debris hit no longer protects every other company.
+- Scriptorium Desks in generated buildings keep their librarian.
+- The Cable Planner won't lay a route in the wrong place after you travel.
+- Hostile sites spawn the configured number of scavengers instead of several times as many (big bases are easier now).
+- The Hydrogen Jetpack no longer wears out.
+- Blast Door gates of up to 512 doors open and close together.
+- Batteries no longer deliver a little more than they hold as they run out.
+- Splash potions and bottles o' enchanting follow low gravity.
+- Jetpacks in a Trinkets slot keep working after an error.
+- The contract quality bar matches real progress; the Thermal Scanner no longer shows negative temperatures.
+- Autocrafting: up to 256 jobs can be queued per storage network (`storage.maxQueuedCraftJobs` in the config, 0 for no limit). Printing extra copies of finished AI work stops at 20 contracts and copies.
+- Screens: the Arms tab's Buy and ammo buttons show properly; clicking an item no longer leaves the search box holding your keys; less stutter in the Terminal with thousands of item types.
+- The vacuum warning and ending effects no longer follow you to the next server or world.
+- The Rail Cannon's third-person camera no longer ends up inside roofs and cliffs.
+- A gun's hold animation plays only on the gun you're using.
+- Handbook: the Silver and Bronze Chiplet, Coke and Steel Ingot pages show their recipe.
+- With Create installed, the Dynamo Coupler and Rack Motor break at pickaxe speed. The Vehicle Chassis shows its proper name.
+
+**Less lag**
+- Orbital strikes, cables in big bases, the Site Planner, maglev station clicks, Terraformer Smooth and fans at the edge of loaded land no longer load land far outside view.
+- Holding a Thermal Scanner in multiplayer, big assembly lines, large pylon networks and the tokamak build guide all cost less.
+- Fixed memory leaks when switching worlds, and a rare crash looking at cables.
+
+**Add-ons**
+- **Quartermaster 1.5.1:** if a gun or vehicle mod update stops restocks from working, the ammo and RackCoin are returned (with a warning) instead of lost. Orbital supply drops slow down smoothly instead of jittering. One unusual vehicle recipe from another mod no longer empties the Dealership.
+- **Grid Charger 1.2.1:** if a Superb Warfare update stops ammo hold refills from working, the ammo is returned instead of lost, and refills pause with one log line instead of failing every step.
+
 ## Rackcraft 3.0.0 (2026-11-21)
 
 The megaprojects update. Back up your world first: 3.0 changes launch pads, rockets and the RC-1.
