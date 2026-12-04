@@ -271,6 +271,14 @@ Each Rackcraft release reaches the modpack as an update, so the mod's changes ab
 - **Rackcraft updates.** Each new Rackcraft release ships as a pack update, with the quest book updated to match.
 - **Being considered: a server pack** for hosting a dedicated server, instead of hosting from your own game with Essential.
 
+## 1.1.0 (2026-12-04)
+
+Back up your world first: 3.0 changes launch pads, rockets and the RC-1.
+
+- **Rackcraft 3.0.1** (bringing in 2.9.0 and 3.0.0 too), with Quartermaster 1.5.1, the Grid Charger 1.2.1 and Dev Tools 1.1.1.
+- **HD textures (64x)** updated for 3.0.
+- **Quest book rebuilt for 3.0:** 21 chapters, 328 quests, including the megaprojects and the RC-1.
+
 ## 1.0.2 (2026-11-06)
 
 - **Rackcraft 2.8.0**, with Quartermaster 1.3.0 and the Grid Charger 1.1.0. In the quest book, the RC-1 rail cannon quest is gone while the cannon is shelved until 3.0, and the E-Waste Recycler quest now covers Fried Modules.
